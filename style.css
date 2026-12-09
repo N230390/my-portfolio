@@ -1,0 +1,22 @@
+body{font-family:arial;Background-color: rgba(192, 193, 233, 0.425);}
+nav{Background-color:Blue;color:white;padding:20px}
+nav a{color:white;text-decoration:none;font-size:16px;margin:15px}
+section{padding:40px;}
+p{font-size:20px;font-family:'Times New Roman';line-height:1.5}
+h2{font-size:40px;color:rgb(3, 3, 44)}
+button{margin:20px;padding:20px;border-radius:5px;background-color:white;color:blue;border-color:blue}
+#home{display:flex;padding:50px;justify-content:flex-start;gap:230px;padding:40px 80px}
+#home img{border-radius:85px}
+#about{padding:40px 80px;background-color:#f0f5ff;}
+#about h2{color:navy;margin-bottom:20px}
+#about p{max-width:800px;margin:10px}
+#skills{padding:40px 80px;}
+#skills h2{color:navy;margin-bottom:30px}
+.skill-c{display:flex;gap:25px;}
+.card{background-color:#f0f5ff;width:220px;padding:5px;border-radius:12px;height:120px}
+.card h3{color:navy}
+#project{padding:40px 80px;background-color:#f0f5ff}
+#project h2{color:navy}
+.pc{display:flex;gap:20px}
+.pcard{background-color:rgb(163, 177, 189);width:350px;padding:10px;border-radius:12px}
+#contact{padding:40px 80px}
